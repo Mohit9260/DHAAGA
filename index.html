@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔥 DHAAGA | GenZ Vibes x Indian Swag</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;500;700;900&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* GenZ Cool Palette [web:26] */
+            --neon-coral: #FF6F61;
+            --electric-green: #00FF00;
+            --midnight-blue: #003366;
+            --genz-gold: #FFD700;
+            --indian-saffron: #FF9933;
+            --brutalist-gray: #2D2D2D;
+            --vibe-purple: #8B00FF;
+        }
+        * { box-sizing: border-box; }
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            background: linear-gradient(135deg, var(--midnight-blue) 0%, var(--brutalist-gray) 50%, var(--indian-saffron) 100%);
+            background-attachment: fixed;
+            overflow-x: hidden;
+            color: #fff;
+        }
+        .glitch { 
+            animation: glitch 1s infinite; 
+            position: relative;
+        }
+        @keyframes glitch {
+            0%, 100% { transform: translate(0); }
+            20% { transform: translate(-2px, 2px); }
+            40% { transform: translate(-2px, -2px); }
+            60% { transform: translate(2px, 2px); }
+            80% { transform: translate(2px, -2px); }
+        }
+        .navbar { 
+            background: rgba(45,45,45,0.95) !important; 
+            backdrop-filter: blur(20px);
+            border-bottom: 2px solid var(--neon-coral);
+        }
+        .navbar-brand { 
+            font-family: 'Orbitron', monospace; 
+            font-size: 2rem; 
+            background: linear-gradient(45deg, var(--genz-gold), var(--electric-green), var(--neon-coral));
+            -webkit-background-clip: text; 
+            -webkit-text-fill-color: transparent; 
+            text-shadow: 0 0 30px currentColor;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+        @keyframes glow {
+            from { filter: drop-shadow(0 0 20px var(--neon-coral)); }
+            to { filter: drop-shadow(0 0 30px var(--electric-green)); }
+        }
+        .hero { 
+            height: 100vh; 
+            background: linear-gradient(45deg, rgba(139,0,255,0.8), rgba(255,105,97,0.8)), 
+                        url('https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=2070') center/cover;
+            position: relative;
+            display: flex;
+            align-items: center;
+            text-align: center;
+        }
+        .hero::before {
+            content: '🔥 GENZ x INDIAN 🔥';
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 1.5rem;
+            font-family: 'Orbitron', monospace;
+            background: var(--electric-green);
+            padding: 10px 30px;
+            border-radius: 50px;
+            box-shadow: 0 0 30px var(--electric-green);
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-20px); }
+            60% { transform: translateX(-50%) translateY(-10px); }
+        }
+        .hero h1 { 
+            font-size: 5rem; 
+            font-weight: 900; 
+            text-shadow: 0 0 50px var(--genz-gold);
+            font-family: 'Orbitron', monospace;
+        }
+        .sticker { 
+            position: absolute; 
+            font-size: 3rem; 
+            animation: float 6s ease-in-out infinite;
+            z-index: 1;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            33% { transform: translateY(-20px) rotate(10deg); }
+            66% { transform: translateY(-10px) rotate(-10deg); }
+        }
+        .category-section { 
+            padding: 100px 0; 
+            position: relative;
+        }
+        .category-hero {
+            height: 60vh;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 50px;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        .category-hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(0,255,0,0.3), rgba(255,111,97,0.3));
+            animation: shimmer 3s infinite;
+        }
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+        .product-card { 
+            background: rgba(255,255,255,0.1); 
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+        .product-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: 0.5s;
+        }
+        .product-card:hover::before { left: 100%; }
+        .product-card:hover { 
+            transform: translateY(-20px) scale(1.05); 
+            box-shadow: 0 30px 60px rgba(0,255,0,0.3);
+            border-color: var(--electric-green);
+        }
+        .genz-badge { 
+            background: linear-gradient(45deg, var(--neon-coral), var(--electric-green));
+            color: #000; 
+            padding: 8px 16px; 
+            border-radius: 30px; 
+            font-weight: 900; 
+            font-size: 0.9rem;
+            box-shadow: 0 5px 15px rgba(255,111,97,0.5);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(0,255,0,0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(0,255,0,0); }
+            100% { box-shadow: 0 0 0 0 rgba(0,255,0,0); }
+        }
+        .vibe-price { 
+            font-size: 2rem; 
+            background: linear-gradient(45deg, var(--genz-gold), var(--indian-saffron));
+            -webkit-background-clip: text; 
+            -webkit-text-fill-color: transparent;
+        }
+        .cart-icon { 
+            position: relative; 
+            font-size: 1.5rem;
+        }
+        .cart-count { 
+            background: var(--electric-green); 
+            box-shadow: 0 0 20px var(--electric-green);
+        }
+        .payment-option { 
+            border: 2px solid transparent; 
+            transition: all 0.3s;
+        }
+        .payment-option:hover { 
+            border-color: var(--neon-coral); 
+            transform: scale(1.05);
+        }
+        footer { 
+            background: linear-gradient(45deg, var(--brutalist-gray), var(--midnight-blue));
+            position: relative;
+        }
+        footer::before {
+            content: '🇮🇳 INDIAN SWAG 🇮🇳';
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--indian-saffron);
+            color: #000;
+            padding: 10px 30px;
+            border-radius: 50px;
+            font-weight: 900;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand glitch" href="#"><i class="fas fa-fire"></i> DHAAGA</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link vibe-text" href="#home">🏠 Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle vibe-text" href="#" data-bs-toggle="dropdown">🛍️ Shop</a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="#oldgen">👨 Old Gen Classic</a></li>
+                            <li><a class="dropdown-item" href="#genz">🔥 GenZ Vibe</a></li>
+                            <li><a class="dropdown-item" href="#shirts">👔 Shirts</a></li>
+                            <li><a class="dropdown-item" href="#bottoms">👖 Jeans/Trousers</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#about">ℹ️ About</a></li>
+                    <li class="nav-item cart-icon ms-3">
+                        <a class="nav-link position-relative p-2" onclick="openCart()">
+                            🛒 <span class="cart-count" id="cartCount">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="sticker" style="top:10%; left:10%;">🇮🇳</div>
+        <div class="sticker" style="top:20%; right:15%; animation-delay: -2s;">🔥</div>
+        <div class="sticker" style="bottom:20%; left:15%; animation-delay: -4s;">✨</div>
+        <div class="container position-relative z-2">
+            <h1 class="display-1 fw-black mb-5">DHAAGA VIBES</h1>
+            <p class="lead fs-2 mb-5">GenZ Neon x Indian Heritage | Inside Label Swag</p>
+            <div class="d-flex flex-column flex-md-row gap-3 justify-content-center">
+                <a href="#genz" class="btn btn-warning btn-lg px-5 py-3 fs-4 shadow-lg" style="background: var(--electric-green)!important; border: none; box-shadow: 0 0 40px var(--electric-green);">
+                    🔥 GenZ Drop
+                </a>
+                <a href="#oldgen" class="btn btn-outline-light btn-lg px-5 py-3 fs-4 border-3">
+                    👨 Classic Heat
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Old Gen Section -->
+    <section id="oldgen" class="category-section">
+        <div class="container">
+            <div class="category-hero" style="background-image: url('https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=2070');">
+                <h2 class="display-3 fw-bold text-white drop-shadow">👨 OLD GEN CLASSIC</h2>
+            </div>
+            <div class="row g-4" id="oldGenGrid"></div>
+        </div>
+    </section>
+
+    <!-- GenZ Section -->
+    <section id="genz" class="category-section" style="background: linear-gradient(135deg, var(--vibe-purple), var(--neon-coral));">
+        <div class="container">
+            <div class="category-hero" style="background-image: linear-gradient(45deg, var(--electric-green), var(--genz-gold)), url('https://images.unsplash.com/photo-1514364108265-cd8b409614aa?q=80');">
+                <h2 class="display-3 fw-bold text-black drop-shadow">🔥 GENZ VIBE DROP</h2>
+            </div>
+            <div class="row g-4" id="genzGrid"></div>
+        </div>
+    </section>
+
+    <!-- Shirts -->
+    <section id="shirts" class="category-section">
+        <div class="container">
+            <div class="category-hero" style="background-image: url('https://images.unsplash.com/photo-1581655353564-df123a1eb820?q=80');">
+                <h2 class="display-3 fw-bold text-white">👔 UNIQUE SHIRTS</h2>
+            </div>
+            <div class="row g-4" id="shirtsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Bottoms -->
+    <section id="bottoms" class="category-section" style="background: var(--midnight-blue);">
+        <div class="container">
+            <div class="category-hero" style="background-image: url('https://images.unsplash.com/photo-1542272604-787c3835535d?q=80');">
+                <h2 class="display-3 fw-bold text-white">👖 JEANS & TROUSERS</h2>
+            </div>
+            <div class="row g-4" id="bottomsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Cart & Checkout Modals (same as before but with vibe styling) -->
+    <div class="modal fade" id="cartModal" tabindex="-1">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content" style="background: linear-gradient(135deg, var(--brutalist-gray), var(--midnight-blue)); color: white; border: none;">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title glitch">🛒 VIBE CART</h5>
+                    <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body" id="cartItems">
+                    <div class="text-center p-5">
+                        <i class="fas fa-shopping-cart fa-4x text-muted mb-3"></i>
+                        <h5>Cart Empty Bhai 😎</h5>
+                    </div>
+                </div>
+                <div class="modal-footer border-0 bg-dark">
+                    <button class="btn btn-outline-light" data-bs-dismiss="modal">Keep Shopping 🔥</button>
+                    <button class="btn btn-warning text-dark fw-bold" onclick="openCheckout()">Checkout Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Simplified checkout for vibe -->
+    <div class="modal fade" id="checkoutModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content" style="background: rgba(45,45,45,0.95); color: white; border: 2px solid var(--neon-coral);">
+                <div class="modal-header bg-gradient text-white">
+                    <h5>💰 Secure Vibes Checkout</h5>
+                </div>
+                <div class="modal-body">
+                    <div id="orderSummary" class="mb-4"></div>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <input class="form-control form-control-lg mb-3 bg-transparent border-warning text-white" placeholder="👤 Name" required>
+                            <input class="form-control form-control-lg mb-3 bg-transparent border-warning text-white" placeholder="📱 WhatsApp Number" required>
+                        </div>
+                        <div class="col-md-6">
+                            <select class="form-select form-select-lg bg-transparent border-warning text-white mb-3" required>
+                                <option>💳 COD (Delhi Free)</option>
+                                <option>💸 UPI/Razorpay</option>
+                            </select>
+                            <textarea class="form-control form-control-lg bg-transparent border-warning text-white" rows="3" placeholder="📍 Address (Delhi NCR Priority)" required></textarea>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer border-0">
+                    <button class="btn btn-outline-light" data-bs-dismiss="modal">← Back</button>
+                    <button class="btn btn-warning btn-lg w-100 fw-bold" onclick="placeOrderVibe()">
+                        🚀 PLACE ORDER VIBE
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="py-5 text-center">
+        <div class="container">
+            <h4 class="mb-3">🇮🇳 DHAAGA x DESI VIBES 🇮🇳</h4>
+            <p>Delhi Swag | Inside Labels Only | +91-9876543210 🔥</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Products with updated prices
+        const products = {
+            oldGen: [
+                {id:1, name:'Classic Round Neck', price:399, type:'tshirt', img:'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab'},
+                {id:2, name:'Cotton Polo Classic', price:399, type:'tshirt', img:'https://images.unsplash.com/photo-1593776451503-5b75d913722d'}
+            ],
+            genz: [
+                {id:3, name:'Oversized Neon Vibe Tee', price:399, type:'tshirt', img:'https://images.unsplash.com/photo-1514364108265-cd8b409614aa'},
+                {id:4, name:'Baggy Street Tee 🔥', price:399, type:'tshirt', img:'https://images.unsplash.com/photo-1580489944761-15a19d654956'}
+            ],
+            shirts: [
+                {id:5, name:'Fusion Mandarin Shirt', price:499, img:'https://images.unsplash.com/photo-1581655353564-df123a1eb820'},
+                {id:6, name:'Slim Linen Shirt', price:499, img:'https://images.unsplash/photo-1595183104482-14b438dc91c2'}
+            ],
+            bottoms: [
+                {id:7, name:'Slim Black Jeans', price:799, type:'jeans', img:'https://images.unsplash.com/photo-1542272604-787c3835535d'},
+                {id:8, name:'Blue Relaxed Jeans', price:799, type:'jeans', img:'https://images.unsplash.com/photo-1520996525101-d4ea921c9ae0'},
+                {id:9, name:'Wide Leg Navy (GenZ)', price:799, type:'jeans', img:'https://images.unsplash.com/photo-1606890658317-7d1187ecaf9c'},
+                {id:10, name:'Baggy Olive Trousers', price:699, type:'trousers', img:'https://images.unsplash.com/photo-1608233965292-343d339acff4'}
+            ]
+        };
+
+        let cart = [];
+
+        // Generate grids (simplified for vibe)
+        function generateGrid(id, list) {
+            document.getElementById(id).innerHTML = list.map(p => `
+                <div class="col-lg-3 col-md-6">
+                    <div class="card product-card h-100 text-center p-4">
+                        <img src="${p.img}" class="card-img-top rounded-3 mb-3" style="height:250px; object-fit:cover;">
+                        <div>
+                            <h5 class="fw-bold">${p.name}</h5>
+                            <div class="vibe-price mb-3">₹${p.price}</div>
+                            ${p.type === 'jeans' ? '<span class="genz-badge">28-36 Waist</span>' : 
+                              p.type === 'trousers' ? '<span class="genz-badge">₹699 Vibe</span>' : ''}
+                            <button class="btn btn-warning w-100 fw-bold mt-3" onclick="addVibe('${p.id}', '${p.name}', ${p.price})">
+                                <i class="fas fa-fire"></i> GRAB VIBE
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function addVibe(id, name, price) {
+            cart.push({id, name, price, quantity:1});
+            updateCartCount();
+            showToast('🔥 Added to Vibe Cart!');
+        }
+
+        function updateCartCount() {
+            document.getElementById('cartCount').textContent = cart.reduce((sum, i) => sum + i.quantity, 0);
+        }
+
+        function openCart() {
+            // Simple cart show
+            new bootstrap.Modal(document.getElementById('cartModal')).show();
+            document.getElementById('cartItems').innerHTML = cart.length ? 
+                cart.map((i, idx) => `<div class="p-3 border-bottom"><strong>${i.name}</strong> x${i.quantity} = ₹${i.price * i.quantity} <button class="btn btn-sm btn-danger float-end" onclick="cart.splice(${idx},1);updateCartCount();">X</button></div>`).join('') + 
+                `<div class="h4 mt-3 text-warning">Total: ₹${cart.reduce((sum,i)=>sum+i.price*i.quantity,0)}</div>` :
+                '<div class="text-center p-5"><i class="fas fa-dizzy fa-3x mb-3"></i><h5>No Vibe Yet 😎</h5></div>';
+        }
+
+        function openCheckout() {
+            document.getElementById('orderSummary').innerHTML = `<div class="h5 mb-3">Cart Vibes: ₹${cart.reduce((sum,i)=>sum+i.price*i.quantity,0)}</div>`;
+            bootstrap.Modal.getInstance(document.getElementById('cartModal')).hide();
+            new bootstrap.Modal(document.getElementById('checkoutModal')).show();
+        }
+
+        function placeOrderVibe() {
+            alert('🚀 VIBE ORDER LOCKED! 🔥\nDelhi 2-3 Days | WhatsApp: +91-9876543210\nTotal Locked Bhai!');
+            cart = [];
+            updateCartCount();
+            bootstrap.Modal.getInstance(document.getElementById('checkoutModal')).hide();
+        }
+
+        function showToast(msg) {
+            const t = document.createElement('div');
+            t.innerHTML = `<div class="alert alert-warning position-fixed top-10 end-10 shadow-lg" style="z-index:9999;">${msg}</div>`;
+            document.body.appendChild(t);
+            setTimeout(()=>t.remove(), 2000);
+        }
+
+        // Init
+        document.addEventListener('DOMContentLoaded', () => {
+            generateGrid('oldGenGrid', products.oldGen);
+            generateGrid('genzGrid', products.genz);
+            generateGrid('shirtsGrid', products.shirts);
+            generateGrid('bottomsGrid', products.bottoms);
+            updateCartCount();
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(a => 
+            a.addEventListener('click', e => {
+                e.preventDefault();
+                document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+            })
+        );
+    </script>
+</body>
+</html>
